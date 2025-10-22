@@ -14,7 +14,7 @@ EXTRAS_REQUIRE = {
         "apispec==5.1.1",
     ],
     "lint": [
-        "flake8==4.0.1",
+        "flake8==7.3.0",
         "flake8-bugbear==22.1.11",
         "pre-commit==2.16.0",
     ],
