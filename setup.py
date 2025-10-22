@@ -15,7 +15,7 @@ EXTRAS_REQUIRE = {
     ],
     "lint": [
         "flake8==4.0.1",
-        "flake8-bugbear==22.1.11",
+        "flake8-bugbear==24.12.12",
         "pre-commit==2.16.0",
     ],
 }
