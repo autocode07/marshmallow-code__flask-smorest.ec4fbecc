@@ -11,7 +11,7 @@ EXTRAS_REQUIRE = {
         "flask==2.0.2",
         "marshmallow==3.14.1",
         "webargs==8.1.0",
-        "apispec==5.1.1",
+        "apispec==6.8.4",
     ],
     "lint": [
         "flake8==4.0.1",
